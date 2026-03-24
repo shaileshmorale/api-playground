@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Public API Playground</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <header>
+      <h1>Public API Playground</h1>
+      <p>Explore different public APIs with our unified testing interface.</p>
+    </header>
+    <main class="grid-container">
+      
+      <section class="card" id="dog-card">
+        <div class="card-header">
+          <h2>🐶 Dog Finder</h2>
+        </div>
+        <div class="card-content" id="dog-content">
+          <p class="placeholder">Click the button to fetch a cute dog!</p>
+        </div>
+        <div class="card-actions">
+          <button id="btn-dog" class="btn primary">Get Dog</button>
+          <button id="btn-dog-copy" class="btn secondary hidden">Copy Image URL</button>
+        </div>
+      </section>
+
+      <section class="card" id="joke-card">
+        <div class="card-header">
+          <h2>😂 Joke Generator</h2>
+        </div>
+        <div class="card-content" id="joke-content">
+          <p class="placeholder">Need a laugh? Generate a random joke.</p>
+        </div>
+        <div class="card-actions">
+          <button id="btn-joke" class="btn primary">Get Joke</button>
+          <button id="btn-joke-next" class="btn secondary hidden">Next Joke</button>
+        </div>
+      </section>
+
+      <section class="card" id="user-card">
+        <div class="card-header">
+          <h2>👤 Random User</h2>
+        </div>
+        <div class="card-content" id="user-content">
+          <p class="placeholder">Generate a random user profile.</p>
+        </div>
+        <div class="card-actions">
+          <button id="btn-user" class="btn primary">Get User</button>
+        </div>
+      </section>
+
+      <section class="card" id="post-card">
+        <div class="card-header">
+          <h2>📝 Mock Posts</h2>
+        </div>
+        <div class="card-content" id="post-content">
+          <p class="placeholder">Fetch a random placeholder post.</p>
+        </div>
+        <div class="card-actions">
+          <button id="btn-post" class="btn primary">Get Post</button>
+        </div>
+      </section>
+
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
